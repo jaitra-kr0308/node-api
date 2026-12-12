@@ -1,16 +1,17 @@
 {
-  "name": "autopilot-node-api",
-  "version": "1.0.0",
-  "description": "Node.js Express REST API demo for AutoPilot",
-  "main": "src/server.js",
-  "scripts": {
-    "start": "node src/server.js",
-    "test": "node --test tests/server.test.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2"
-  },
-  "engines": {
-    "node": ">=20"
-  }
+    "name":  "autopilot-node-api",
+    "version":  "1.0.0",
+    "description":  "Node.js Express REST API demo for AutoPilot",
+    "main":  "src/server.js",
+    "scripts":  {
+                    "start":  "node src/server.js",
+                    "test":  "node --test tests/server.test.js",
+                    "build":  "node --check src/server.js"
+                },
+    "dependencies":  {
+                         "express":  "^4.21.2"
+                     },
+    "engines":  {
+                    "node":  "\u003e=20"
+                }
 }
